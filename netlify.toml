@@ -1,0 +1,4 @@
+# Runs the password gate in front of every page.
+[[edge_functions]]
+  path = "/*"
+  function = "auth"
