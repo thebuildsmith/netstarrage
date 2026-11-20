@@ -283,8 +283,7 @@ let last='';
 S.forEach(s=>{
   if(s.j!==last){nav.insertAdjacentHTML('beforeend',`<h3>${s.j}</h3>`);pick.insertAdjacentHTML('beforeend',`<optgroup label="${s.j}"></optgroup>`);last=s.j;}
   const tag=(s.legal||s.legalTag)?'<span class="tag">LEGAL</span>':'';
-  const fx=hasAfter(s)?'<span class="fx">FIXED</span>':'';
-  nav.insertAdjacentHTML('beforeend',`<a href="#${s.id}" data-id="${s.id}">${esc(s.t)}${tag}${fx}</a>`);
+  nav.insertAdjacentHTML('beforeend',`<a href="#${s.id}" data-id="${s.id}">${esc(s.t)}${tag}</a>`);
   pick.lastElementChild.insertAdjacentHTML('beforeend',`<option value="${s.id}">${esc(s.t)}</option>`);
 });
 pick.addEventListener('change',()=>{location.hash=pick.value});
