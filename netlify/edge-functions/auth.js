@@ -1,9 +1,9 @@
 // Password gate for the whole review site, with its own sign-in page.
 // Only SHA-256 values are kept here, never the password itself.
 const PASSWORD_SHA256 = "b8f278f242cf2fee9e0f26617c8f1dfb6b547c8916ac07f55aac6a4eda3b39b4";
-const COOKIE_NAME = "nsr_access";
+const COOKIE_NAME = "nsr_access_v2";
 const COOKIE_VALUE = "540165f1d871f11b6bc89e8db93e90e8ac029c50fba6fb11685857976981d933";
-const COOKIE_DAYS = 30;
+const COOKIE_DAYS = 1;
 
 async function sha256(text) {
   const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
